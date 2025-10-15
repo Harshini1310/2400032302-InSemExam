@@ -1,4 +1,4 @@
-.container {
+.student-card {
   display: flex;
   border: 1px solid #ccc;
   padding: 16px;
@@ -7,18 +7,23 @@
   max-width: 600px;
   margin: 16px auto;
   background-color: #f9f9f9;
-}
-
-.desktop {
+  align-items: center; /* default for desktop */
   flex-direction: row;
-  align-items: center;
 }
 
-.mobile {
+.student-card.mobile {
   flex-direction: column;
   align-items: flex-start;
 }
 
-.label {
+.student-card > div {
+  margin-bottom: 8px;
+}
+
+.student-card > div:last-child {
+  margin-bottom: 0;
+}
+
+.student-label {
   font-weight: bold;
 }
